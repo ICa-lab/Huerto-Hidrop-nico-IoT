@@ -2,11 +2,11 @@
 // -------------------- BLYNK --------------------
 #define BLYNK_TEMPLATE_ID   "TMPL5QtqHJfXA"
 #define BLYNK_TEMPLATE_NAME "Quickstart Device"
-#define BLYNK_AUTH_TOKEN    "fXF_TMsoQX9SV4vNTrwMFFTahQ63u-WH"
+#define BLYNK_AUTH_TOKEN    ""
 #define BLYNK_PRINT Serial
 
-char ssid[] = "MiFibra-546E";
-char pass[] = "kFPDtXK3";
+char ssid[] = "";
+char pass[] = "";
 
 // --------------------LIBRERÍAS --------------------
 
@@ -18,14 +18,14 @@ char pass[] = "kFPDtXK3";
 #include <ThingSpeak.h>
 
 // -------------------- WIFI --------------------
-const char* WIFI_SSID = "MiFibra-546E";
-const char* WIFI_PASS = "kFPDtXK3";
+const char* WIFI_SSID = "";
+const char* WIFI_PASS = "";
 WiFiClient wifiClient;
 BlynkTimer timer;
 
 // --------------------THINGSPEAK --------------------
-constexpr unsigned long THINGSPEAK_CHANNEL_ID = 2291497;
-const char* THINGSPEAK_WRITE_API_KEY = "FB2IKYVQ6LOREMEY";
+constexpr unsigned long THINGSPEAK_CHANNEL_ID = ;
+const char* THINGSPEAK_WRITE_API_KEY = "";
 
 //-------------------- CONFIGURACIÓN SENSOR SUELO CAPACITIVO V1.2 --------------------
 const int SENSOR_SUELO = 34;       // Pin analógico del sensor capacitivo
